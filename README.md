@@ -69,8 +69,8 @@ SQLite is included with Python's standard library, so a separate SQLite server i
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/farelouzy-io/SQL-INJECTION-LAB.git
-cd SQL-INJECTION-LAB
+git clone https://github.com/farelouzy-io/SQL-INJECTION.git
+cd SQL-INJECTION
 ```
 
 
