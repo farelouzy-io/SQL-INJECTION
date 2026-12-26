@@ -91,8 +91,6 @@ If your environment does not support virtual environments yet, install the relev
 pip install -r requirements.txt
 ```
 
-If you do not have a `requirements.txt` yet, create one containing:
-
 ```text
 Flask>=3.1,<4.0
 ```
